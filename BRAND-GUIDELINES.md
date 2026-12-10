@@ -4,7 +4,7 @@
 
 **Brand Name:** ALPHANAURA  
 **Brand Direction:** Modern Sovereign  
-**Brand Character:** Premium, minimal, distinctive, modern and timeless.
+**Intended Brand Character:** Premium, minimal, distinctive, modern and timeless.
 
 The brand should communicate confidence, originality and professionalism without appearing aggressive or overly decorative.
 
@@ -29,10 +29,12 @@ These are the established brand colour selections.
 The accepted creative direction is:
 
 - Modern Sovereign.
-- Existing mythical creature concept to be preserved.
-- Symbol combined with the ALPHANAURA wordmark.
-- Standalone symbol version required.
-- Monochrome and reversed versions required.
+- Preserve the existing mythical creature concept.
+- Combine the symbol with the ALPHANAURA wordmark.
+- Provide vertical and horizontal logo compositions.
+- Provide a standalone symbol version.
+- Provide monochrome and reversed-white versions.
+- Maintain legibility at small sizes.
 
 **Status:** Final logo artwork is still under evaluation. These guidelines do not represent final logo approval.
 
@@ -58,12 +60,11 @@ The brand should communicate:
 
 ## 7. Visual Elements to Avoid
 
-- Generic creature illustrations.
-- Stock artwork.
+- Generic or stock creature illustrations; preserve the existing mythical creature concept.
 - Esports or fantasy styling.
 - Generic AI, chip or circuit symbols.
 - Excessive ornamentation.
-- Cheap 3D effects and gradients.
+- Cheap 3D and metallic effects.
 - Generic template typography.
 
 ## 8. Brand Consistency
